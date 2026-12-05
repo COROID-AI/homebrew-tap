@@ -3,8 +3,8 @@
 class CoroidConnector < Formula
   desc "Lets the coding agents on your machine do work CoRoid assigns to them"
   homepage "https://github.com/COROID-AI/coroid-connector"
-  url "https://registry.npmjs.org/@coroid/connector/-/connector-0.7.2.tgz"
-  sha256 "acb02ba233dfd66a1f9e8a08b82fb2823fd56fc5f61e4c72e832dceadcf338c9"
+  url "https://registry.npmjs.org/@coroid/connector/-/connector-0.8.0.tgz"
+  sha256 "7972074802c99adf897b3c5d68dabd118d83971f7f7d7a626058bd7f7dd382ac"
   license "Apache-2.0"
 
   depends_on "node"
